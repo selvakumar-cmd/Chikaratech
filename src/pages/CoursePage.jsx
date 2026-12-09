@@ -17,6 +17,7 @@ import {
   COURSE_CONTENTS,
   N5_SAMPLER,
   GREETING_PRACTICE,
+  GATEWAY_INDIA_JAPAN,
 } from "../data/schoolData";
 import Reveal from "../components/Reveal";
 import { speakJapanese } from "../utils/japaneseSpeech";
@@ -361,6 +362,35 @@ export default function CoursePage() {
                   </p>
                 </div>
               ))}
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <div className="rounded-3xl bg-[#0F254A] border border-[#D4AF37]/40 p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
+              <div className="space-y-2 max-w-2xl">
+                <p className="text-xs font-extrabold uppercase tracking-widest text-[#FFD100]">
+                  {GATEWAY_INDIA_JAPAN.pillarsLine}
+                </p>
+                <h3 className="text-2xl font-extrabold text-white">
+                  {GATEWAY_INDIA_JAPAN.headline} (JLPT N5 to N3)
+                </h3>
+                <p className="text-sm text-[#F3EBD8]/85 leading-relaxed">
+                  {GATEWAY_INDIA_JAPAN.description}{" "}
+                  <strong className="text-[#FFD100]">
+                    {GATEWAY_INDIA_JAPAN.motto}
+                  </strong>
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2 shrink-0">
+                {GATEWAY_INDIA_JAPAN.levels.map((l) => (
+                  <span
+                    key={l.level}
+                    className="rounded-xl bg-[#061024] border border-[#D4AF37]/40 px-3.5 py-2 text-xs font-extrabold text-[#FFD100]"
+                  >
+                    {l.level}
+                  </span>
+                ))}
+              </div>
             </div>
           </Reveal>
 

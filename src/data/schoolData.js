@@ -1,3 +1,17 @@
+export const GATEWAY_INDIA_JAPAN = {
+  headline: "Your Gateway from India to Japan",
+  pillarsLine:
+    "Japanese Language Training | Technical Skills | Japan Career Development",
+  description:
+    "Learn Japanese from N5 to N3. Develop professional communication skills and prepare for education and career opportunities in Japan.",
+  motto: "Learn in India. Prepare for Japan. Build Your Global Career.",
+  levels: [
+    { level: "JLPT N5", tag: "Foundations & Spoken Basics" },
+    { level: "JLPT N4", tag: "Daily & Workplace Fluency" },
+    { level: "JLPT N3", tag: "Business & Japan Career Readiness" },
+  ],
+};
+
 export const SCHOOL_INFO = {
   name: "Chikara Online Japanese School",
   shortName: "Chikara",
@@ -495,7 +509,7 @@ export const SERVICE_PILLARS = [
       "We provide practical Japanese language training designed for students, working professionals, IT employees, and aspiring Japanese bilingual professionals.",
     listLabel: "Training Programs",
     items: [
-      "Japanese Language – JLPT N5 and N4 Preparation",
+      "Japanese Language – JLPT N5 to N3 Preparation",
       "Spoken Japanese and Practical Communication",
       "Business Japanese Communication",
       "Japanese for IT Professionals",

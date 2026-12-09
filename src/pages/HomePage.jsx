@@ -23,6 +23,7 @@ import {
   TRAINER_PROFILE,
   SCRIPT_SHOWCASE,
   COURSE_AUDIENCES,
+  GATEWAY_INDIA_JAPAN,
 } from "../data/schoolData";
 import { ChochinLantern, SakuraBlossom } from "../components/SakuraAccent";
 import DemoBookingCard from "../components/DemoBookingCard";
@@ -64,7 +65,7 @@ export default function HomePage() {
                 </span>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D4AF37]/15 border border-[#D4AF37]/50 px-3.5 py-1 text-xs font-extrabold text-[#FFD100]">
                   <Sparkles className="w-3.5 h-3.5 text-[#FFD100]" />
-                  1 FREE Demo Class Included
+                  1 FREE Demo Class · N5 to N3 Pathway
                 </span>
               </div>
 
@@ -213,6 +214,42 @@ export default function HomePage() {
                 </div>
               );
             })}
+          </div>
+
+          {/* YOUR GATEWAY FROM INDIA TO JAPAN */}
+          <div className="mt-8 rounded-3xl bg-gradient-to-r from-[#0B1D3A] via-[#10264C] to-[#0B1D3A] border-2 border-[#D4AF37]/45 p-6 sm:p-8 shadow-2xl">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+              <div className="lg:col-span-7 space-y-3">
+                <p className="text-[11px] sm:text-xs font-extrabold uppercase tracking-widest text-[#FFD100]">
+                  {GATEWAY_INDIA_JAPAN.pillarsLine}
+                </p>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#FAF4E8]">
+                  {GATEWAY_INDIA_JAPAN.headline}
+                </h2>
+                <p className="text-sm sm:text-base text-[#F3EBD8]/85 leading-relaxed">
+                  {GATEWAY_INDIA_JAPAN.description}
+                </p>
+                <p className="inline-flex items-center gap-2 rounded-xl bg-[#C41E24]/25 border border-[#D4AF37]/35 px-4 py-2 text-xs sm:text-sm font-extrabold text-[#FFD100]">
+                  <Globe className="w-4 h-4 shrink-0" />
+                  {GATEWAY_INDIA_JAPAN.motto}
+                </p>
+              </div>
+              <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-2.5">
+                {GATEWAY_INDIA_JAPAN.levels.map((lvl) => (
+                  <div
+                    key={lvl.level}
+                    className="rounded-xl bg-[#061024]/80 border border-[#D4AF37]/30 px-4 py-3 flex items-center justify-between gap-3"
+                  >
+                    <span className="text-sm font-extrabold text-[#FFD100]">
+                      {lvl.level}
+                    </span>
+                    <span className="text-xs font-semibold text-[#F3EBD8]/80 text-right">
+                      {lvl.tag}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
