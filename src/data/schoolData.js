@@ -12,6 +12,73 @@ export const GATEWAY_INDIA_JAPAN = {
   ],
 };
 
+export const WHY_JAPAN = {
+  eyebrow: "WHY JAPAN?",
+  headline: "Discover Opportunities. Experience Innovation. Build Your Future.",
+  intro:
+    "Japan is a global leader in technology, engineering, manufacturing, education and innovation. It offers Indian students and professionals opportunities to gain international exposure, develop valuable skills and build rewarding careers.",
+  reasons: [
+    {
+      num: "01",
+      title: "Strong Career Opportunities",
+      desc: "Explore opportunities in IT, software development, engineering, automotive, manufacturing, data centres, hospitality and other industries.",
+    },
+    {
+      num: "02",
+      title: "Advanced Technology",
+      desc: "Experience Japan's advancements in robotics, artificial intelligence, automation, cloud computing, electronics and infrastructure.",
+    },
+    {
+      num: "03",
+      title: "Growing Demand for International Talent",
+      desc: "Japanese companies recruit skilled international professionals to support their global business operations and address workforce needs.",
+    },
+    {
+      num: "04",
+      title: "Quality Education",
+      desc: "Explore Japanese universities, vocational schools, specialised programmes and scholarship opportunities.",
+    },
+    {
+      num: "05",
+      title: "Attractive Professional Environment",
+      desc: "Experience teamwork, discipline, continuous improvement, quality standards and professional development in Japanese organisations.",
+    },
+    {
+      num: "06",
+      title: "Safe and Well-Developed Infrastructure",
+      desc: "Japan is known for its efficient public transportation, advanced infrastructure, technological development and organised urban environments.",
+    },
+    {
+      num: "07",
+      title: "Global Career Development",
+      desc: "Develop international work experience, cross-cultural communication skills and professional connections that can strengthen your future career.",
+    },
+    {
+      num: "08",
+      title: "Japanese Language – Your Competitive Advantage",
+      desc: "Learning Japanese helps you communicate confidently, understand Japanese culture and access opportunities with Japanese companies.",
+    },
+  ],
+};
+
+export const WHY_CHIKARATECH = {
+  title: "Why Learn Japanese with ChikaraTech?",
+  intro:
+    "At ChikaraTech, we prepare Indian students and professionals for opportunities connected with Japan.",
+  points: [
+    "JLPT N5, N4 and N3 training.",
+    "Spoken Japanese and conversation practice.",
+    "Business Japanese and workplace communication.",
+    "Japanese company interview preparation.",
+    "Technical Japanese for IT and engineering professionals.",
+    "Study and career guidance for Japan.",
+  ],
+  closingHeadline: "Your Future. Your Opportunity. Japan.",
+  closingSub: "Start learning Japanese today with ChikaraTech.",
+  closingMotto:
+    "Learn Japanese in India. Prepare for opportunities in Japan. Build a global future.",
+};
+
 export const SCHOOL_INFO = {
   name: "Chikara Online Japanese School",
   shortName: "Chikara",

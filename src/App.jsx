@@ -8,6 +8,7 @@ import HomePage from "./pages/HomePage";
 import CoursePage from "./pages/CoursePage";
 import TrainerPage from "./pages/TrainerPage";
 import ServicesPage from "./pages/ServicesPage";
+import WhyJapanPage from "./pages/WhyJapanPage";
 import ContactPage from "./pages/ContactPage";
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/course" element={<CoursePage />} />
             <Route path="/trainer" element={<TrainerPage />} />
+            <Route path="/why-japan" element={<WhyJapanPage />} />
             <Route path="/services" element={<ServicesPage />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="*" element={<HomePage />} />

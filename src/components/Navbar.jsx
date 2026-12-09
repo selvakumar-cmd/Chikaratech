@@ -6,8 +6,9 @@ import { CONTACTS } from "../data/schoolData";
 
 const NAV_ITEMS = [
   { to: "/", label: "Home" },
-  { to: "/course", label: "JLPT N5 Course" },
-  { to: "/trainer", label: "About Trainer" },
+  { to: "/course", label: "N5 Course" },
+  { to: "/why-japan", label: "Why Japan" },
+  { to: "/trainer", label: "Trainer" },
   { to: "/services", label: "IT & Services" },
   { to: "/contact", label: "Contact" },
 ];

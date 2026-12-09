@@ -77,6 +77,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/why-japan" className="text-[#F3EBD8]/80 hover:text-[#FFD100] transition-colors">
+                  Why Japan &amp; ChikaraTech
+                </Link>
+              </li>
+              <li>
                 <Link to="/trainer" className="text-[#F3EBD8]/80 hover:text-[#FFD100] transition-colors">
                   Trainer — Harishankar
                 </Link>

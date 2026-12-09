@@ -28,6 +28,7 @@ import {
 import { ChochinLantern, SakuraBlossom } from "../components/SakuraAccent";
 import DemoBookingCard from "../components/DemoBookingCard";
 import Reveal from "../components/Reveal";
+import WhyJapanSection from "../components/WhyJapanSection";
 import { speakJapanese } from "../utils/japaneseSpeech";
 
 export default function HomePage() {
@@ -528,6 +529,9 @@ export default function HomePage() {
           </Reveal>
         </div>
       </section>
+
+      {/* WHY JAPAN & WHY CHIKARATECH */}
+      <WhyJapanSection />
 
       {/* TRAINER SPOTLIGHT */}
       <section className="py-16 lg:py-20 bg-gradient-to-b from-[#061024] to-[#0B1D3A] text-white border-b border-[#D4AF37]/25">
