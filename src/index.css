@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans JP", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Noto Sans JP", system-ui, sans-serif;
+  --font-serif-jp: "Shippori Mincho", "Noto Serif JP", Georgia, serif;
+
+  --color-navy: #0B1D3A;
+  --color-navy-deep: #061024;
+  --color-royal-card: #0F254A;
+  --color-crimson: #C41E24;
+  --color-crimson-dark: #9E151A;
+  --color-gold: #D4AF37;
+  --color-gold-bright: #FFD100;
+  --color-silk: #F3EBD8;
+  --color-silk-light: #FAF4E8;
+  --color-matcha: #2E7D32;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #061024;
+    color: #FAF4E8;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.font-serif-jp {
+  font-family: var(--font-serif-jp);
+}
+
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+/* Royal Indigo Seigaiha Wave Texture */
+.bg-royal-seigaiha {
+  background-color: #071329;
+  background-image:
+    radial-gradient(circle at 100% 150%, rgba(212, 175, 55, 0.06) 24%, transparent 25%),
+    radial-gradient(circle at 0% 150%, rgba(212, 175, 55, 0.06) 24%, transparent 25%),
+    radial-gradient(circle at 50% 100%, rgba(196, 30, 36, 0.05) 34%, transparent 35%);
+  background-size: 48px 24px;
+}
+
+/* Warm Royal Silk Parchment Seigaiha */
+.bg-silk-seigaiha {
+  background-color: #EFE5D0;
+  background-image:
+    radial-gradient(circle at 100% 150%, rgba(11, 29, 58, 0.045) 24%, transparent 25%),
+    radial-gradient(circle at 0% 150%, rgba(11, 29, 58, 0.045) 24%, transparent 25%),
+    radial-gradient(circle at 50% 100%, rgba(196, 30, 36, 0.03) 34%, transparent 35%);
+  background-size: 48px 24px;
+}
+
+.bg-royal-glow {
+  background-image: radial-gradient(circle at 75% 30%, rgba(212, 175, 55, 0.14), transparent 52%),
+    radial-gradient(circle at 15% 80%, rgba(196, 30, 36, 0.12), transparent 45%);
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 5s ease-in-out infinite;
+}
+
+@keyframes sakura-drift {
+  0% {
+    transform: translate3d(0, -10%, 0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate3d(60px, 110vh, 0) rotate(240deg);
+    opacity: 0;
+  }
+}
+
+.animate-sakura-1 {
+  animation: sakura-drift 15s linear infinite;
+}
+
+.animate-sakura-2 {
+  animation: sakura-drift 19s linear 4s infinite;
+}
+
+.animate-sakura-3 {
+  animation: sakura-drift 22s linear 8s infinite;
+}
