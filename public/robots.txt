@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://selvakumar-cmd.github.io/Chikaratech/sitemap.xml
+Sitemap: https://chikaratech.vercel.app/sitemap.xml
