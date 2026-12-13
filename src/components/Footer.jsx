@@ -56,7 +56,7 @@ export default function Footer() {
               client &amp; Japan workplace experience.
             </p>
             <p className="text-xs font-semibold text-[#FFD100]">
-              Affordable Fees · Quality Learning · 1 FREE Demo Class
+              Online &amp; Offline (Medavakkam &amp; Guindy, Chennai) · 1 FREE Demo Class
             </p>
           </div>
 

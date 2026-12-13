@@ -122,9 +122,9 @@ export default function ContactPage() {
                     <Clock className="w-4 h-4" /> Batch Summary
                   </div>
                   <ul className="space-y-1.5 text-sm text-[#F3EBD8]/90">
-                    <li>• Course: Japanese Spoken Course (JLPT N5)</li>
+                    <li>• Course: Japanese Spoken Course (JLPT N5 to N3)</li>
                     <li>• Duration: 4 Months (2 Days Per Week)</li>
-                    <li>• Mode: Online &amp; Offline Options</li>
+                    <li>• Mode: Online &amp; Offline (Medavakkam &amp; Guindy, Chennai)</li>
                     <li>• Trial: 1 FREE Demo Class before enrollment</li>
                   </ul>
                 </div>
