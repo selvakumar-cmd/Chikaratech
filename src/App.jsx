@@ -10,10 +10,11 @@ import TrainerPage from "./pages/TrainerPage";
 import ServicesPage from "./pages/ServicesPage";
 import WhyJapanPage from "./pages/WhyJapanPage";
 import ContactPage from "./pages/ContactPage";
+import LocalSchoolPage from "./pages/LocalSchoolPage";
 
-export default function App() {
+export function AppShell() {
   return (
-    <BrowserRouter basename={import.meta.env.BASE_URL}>
+    <>
       <ScrollToTop />
       <div className="min-h-screen flex flex-col bg-[#061024] text-[#FAF4E8]">
         <Navbar />
@@ -25,12 +26,32 @@ export default function App() {
             <Route path="/why-japan" element={<WhyJapanPage />} />
             <Route path="/services" element={<ServicesPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route
+              path="/japanese-school-medavakkam"
+              element={<LocalSchoolPage areaSlug="medavakkam" />}
+            />
+            <Route
+              path="/japanese-school-guindy"
+              element={<LocalSchoolPage areaSlug="guindy" />}
+            />
+            <Route
+              path="/japanese-school-pallikaranai"
+              element={<LocalSchoolPage areaSlug="pallikaranai" />}
+            />
             <Route path="*" element={<HomePage />} />
           </Routes>
         </main>
         <Footer />
         <WhatsAppConcierge />
       </div>
+    </>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <AppShell />
     </BrowserRouter>
   );
 }

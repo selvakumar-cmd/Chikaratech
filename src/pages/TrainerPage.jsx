@@ -13,10 +13,21 @@ import {
 } from "lucide-react";
 import { TRAINER_PROFILE, TRAINER_TIMELINE } from "../data/schoolData";
 import Reveal from "../components/Reveal";
+import SeoHead from "../components/SeoHead";
+import { getBreadcrumbJsonLd } from "../data/seoData";
 
 export default function TrainerPage() {
   return (
     <div>
+      <SeoHead
+        path="/trainer"
+        jsonLd={[
+          getBreadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Trainer — Harishankar", path: "/trainer" },
+          ]),
+        ]}
+      />
       {/* ROYAL TRAINER HERO */}
       <section className="bg-royal-seigaiha bg-royal-glow border-b border-[#D4AF37]/30 py-14 lg:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -73,7 +84,10 @@ export default function TrainerPage() {
               <div className="relative flex-1 rounded-3xl overflow-hidden border-2 border-[#D4AF37]/50 shadow-2xl bg-[#0F254A]">
                 <img
                   src={`${import.meta.env.BASE_URL}images/trainer-japan-bridge.jpg`}
-                  alt="Tokyo skyline and Mount Fuji career bridge"
+                  alt="Tokyo skyline and Mount Fuji career bridge — Harishankar Japanese Trainer Chennai"
+                  width="1000"
+                  height="800"
+                  decoding="async"
                   className="w-full h-80 sm:h-[430px] object-cover"
                 />
                 <div className="absolute bottom-4 left-4 right-4 rounded-2xl bg-[#061024]/92 backdrop-blur-md text-white p-4 border border-[#D4AF37]/40 flex items-center justify-between gap-4">

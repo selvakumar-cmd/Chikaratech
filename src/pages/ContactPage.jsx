@@ -12,6 +12,8 @@ import {
 import { CONTACTS, FAQS, SCHOOL_INFO } from "../data/schoolData";
 import DemoBookingCard from "../components/DemoBookingCard";
 import Reveal from "../components/Reveal";
+import SeoHead from "../components/SeoHead";
+import { getBreadcrumbJsonLd, getFaqJsonLd } from "../data/seoData";
 
 export default function ContactPage() {
   const [openFaq, setOpenFaq] = useState(0);
@@ -27,6 +29,16 @@ export default function ContactPage() {
 
   return (
     <div>
+      <SeoHead
+        path="/contact"
+        jsonLd={[
+          getFaqJsonLd(FAQS),
+          getBreadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Book Free Demo & Contact", path: "/contact" },
+          ]),
+        ]}
+      />
       {/* HEADER */}
       <section className="bg-royal-seigaiha bg-royal-glow text-white py-14 lg:py-16 border-b-2 border-[#D4AF37]/35">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
@@ -124,7 +136,7 @@ export default function ContactPage() {
                   <ul className="space-y-1.5 text-sm text-[#F3EBD8]/90">
                     <li>• Course: Japanese Spoken Course (JLPT N5 to N3)</li>
                     <li>• Duration: 4 Months (2 Days Per Week)</li>
-                    <li>• Mode: Online &amp; Offline (Medavakkam &amp; Guindy, Chennai)</li>
+                    <li>• Mode: Online &amp; Offline (Medavakkam, Guindy &amp; Pallikaranai, Chennai)</li>
                     <li>• Trial: 1 FREE Demo Class before enrollment</li>
                   </ul>
                 </div>

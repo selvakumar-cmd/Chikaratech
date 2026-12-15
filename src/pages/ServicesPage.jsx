@@ -19,6 +19,8 @@ import {
   CONTACTS,
 } from "../data/schoolData";
 import Reveal from "../components/Reveal";
+import SeoHead from "../components/SeoHead";
+import { getBreadcrumbJsonLd } from "../data/seoData";
 
 const PILLAR_ICONS = [Server, HardDrive, Globe2, GraduationCap, Handshake];
 
@@ -32,6 +34,15 @@ export default function ServicesPage() {
 
   return (
     <div>
+      <SeoHead
+        path="/services"
+        jsonLd={[
+          getBreadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "IT & Bilingual Services", path: "/services" },
+          ]),
+        ]}
+      />
       {/* ROYAL HERO & ABOUT OUR BUSINESS */}
       <section className="bg-royal-seigaiha bg-royal-glow text-white py-14 lg:py-20 border-b-2 border-[#D4AF37]/40 relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

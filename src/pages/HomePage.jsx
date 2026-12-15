@@ -29,6 +29,10 @@ import { ChochinLantern, SakuraBlossom } from "../components/SakuraAccent";
 import DemoBookingCard from "../components/DemoBookingCard";
 import Reveal from "../components/Reveal";
 import WhyJapanSection from "../components/WhyJapanSection";
+import LocalCentersSection from "../components/LocalCentersSection";
+import SeoHead from "../components/SeoHead";
+import { FAQS } from "../data/schoolData";
+import { getCourseJsonLd, getFaqJsonLd } from "../data/seoData";
 import { speakJapanese } from "../utils/japaneseSpeech";
 
 export default function HomePage() {
@@ -44,6 +48,7 @@ export default function HomePage() {
 
   return (
     <div>
+      <SeoHead path="/" jsonLd={[getCourseJsonLd(), getFaqJsonLd(FAQS)]} />
       {/* ROYAL HERO SECTION */}
       <section className="relative overflow-hidden bg-royal-seigaiha bg-royal-glow border-b border-[#D4AF37]/25">
         {/* Subtle Drifting Sakura Petals */}
@@ -103,12 +108,16 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <p className="text-base sm:text-lg text-[#F3EBD8]/85 max-w-xl leading-relaxed">
+                <p className="text-base sm:text-lg text-[#F3EBD8]/85 max-w-xl leading-relaxed">
                 Start completely from zero with{" "}
                 <strong className="text-white">Harishankar (Hari)</strong> — a
                 Japanese Bilingual IT Professional with{" "}
                 <strong className="text-[#FFD100]">13+ years</strong> of
-                Japanese client experience. Designed for{" "}
+                Japanese client experience. Offline classes in{" "}
+                <strong className="text-white">
+                  Medavakkam, Guindy &amp; Pallikaranai (Chennai)
+                </strong>{" "}
+                and Live Online — built for{" "}
                 <strong className="text-[#FFD100]">
                   affordable fees with quality learning
                 </strong>
@@ -136,7 +145,11 @@ export default function HomePage() {
               <div className="relative flex-1 rounded-3xl overflow-hidden border-2 border-[#D4AF37]/50 shadow-[0_20px_60px_rgba(0,0,0,0.55)] bg-[#F3EBD8]">
                 <img
                   src={`${import.meta.env.BASE_URL}images/hero-japan.jpg`}
-                  alt="Mount Fuji, Crimson Sun, Five-Tier Pagoda, Sakura Blossoms, and Japanese Lantern"
+                  alt="Chikara Online Japanese School in Medavakkam, Guindy & Pallikaranai, Chennai — Mount Fuji and Pagoda"
+                  width="1200"
+                  height="900"
+                  fetchPriority="high"
+                  decoding="async"
                   className="w-full h-[330px] sm:h-[420px] lg:h-[460px] object-cover object-[78%_center]"
                 />
                 {/* Floating Chochin Lantern badge */}
@@ -428,7 +441,11 @@ export default function HomePage() {
                 <div className="rounded-3xl overflow-hidden border-2 border-[#D4AF37]/45 shadow-2xl bg-[#0F254A]">
                   <img
                     src={`${import.meta.env.BASE_URL}images/course-study.jpg`}
-                    alt="Online Japanese class laptop, calligraphy notebook, and matcha cup"
+                    alt="Spoken Japanese classes in Medavakkam, Guindy & Pallikaranai — laptop, calligraphy notebook, and matcha"
+                    width="1000"
+                    height="750"
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-72 sm:h-88 object-cover"
                   />
                   <div className="p-6 bg-gradient-to-r from-[#0B1D3A] to-[#122A52] text-white border-t border-[#D4AF37]/30">
@@ -598,6 +615,10 @@ export default function HomePage() {
                   <img
                     src={`${import.meta.env.BASE_URL}images/trainer-japan-bridge.jpg`}
                     alt="Tokyo skyline, Mount Fuji, and Japan IT career bridge illustration"
+                    width="1000"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-72 sm:h-96 object-cover"
                   />
                 </div>
@@ -607,6 +628,9 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* CHENNAI LOCAL CENTERS (MEDAVAKKAM, GUINDY & PALLIKARANAI) */}
+      <LocalCentersSection />
+
       {/* BOTTOM BOOKING SECTION (SILK PARCHMENT + ROYAL BOOKING CARD) */}
       <section className="py-16 lg:py-20 bg-silk-seigaiha text-[#0B1D3A]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -614,7 +638,7 @@ export default function HomePage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
               <div className="lg:col-span-6 space-y-5">
                 <span className="inline-block rounded-full bg-[#0B1D3A] text-[#FFD100] px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider">
-                  Malaysia &amp; India Batches Open
+                  Chennai (Medavakkam · Guindy · Pallikaranai) &amp; Online Batches
                 </span>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0B1D3A]">
                   Learn Japanese for Life, Work &amp; Success!
@@ -622,8 +646,11 @@ export default function HomePage() {
                 <p className="text-[#0B1D3A]/85 leading-relaxed">
                   Reserve your <strong>1 FREE Demo Class</strong> today and see
                   how easy and enjoyable Japanese becomes with the right
-                  guidance. Available in both <strong>Online</strong> and{" "}
-                  <strong>Offline</strong> formats, 2 days per week.
+                  guidance. Available in both <strong>Live Online</strong> and{" "}
+                  <strong>
+                    Offline Chennai classes (Medavakkam, Guindy &amp; Pallikaranai)
+                  </strong>
+                  , 2 days per week.
                 </p>
                 <ul className="space-y-2.5 text-sm font-semibold text-[#0B1D3A]">
                   {[

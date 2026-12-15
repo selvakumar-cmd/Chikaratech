@@ -56,8 +56,30 @@ export default function Footer() {
               client &amp; Japan workplace experience.
             </p>
             <p className="text-xs font-semibold text-[#FFD100]">
-              Online &amp; Offline (Medavakkam &amp; Guindy, Chennai) · 1 FREE Demo Class
+              Online &amp; Offline (Medavakkam, Guindy &amp; Pallikaranai, Chennai) · 1 FREE Demo Class
             </p>
+            <div className="flex flex-wrap gap-2 pt-1">
+              <Link
+                to="/japanese-school-medavakkam"
+                className="text-[11px] text-[#F3EBD8]/75 hover:text-[#FFD100] underline underline-offset-2"
+              >
+                Medavakkam
+              </Link>
+              <span className="text-[#D4AF37]/50">·</span>
+              <Link
+                to="/japanese-school-guindy"
+                className="text-[11px] text-[#F3EBD8]/75 hover:text-[#FFD100] underline underline-offset-2"
+              >
+                Guindy
+              </Link>
+              <span className="text-[#D4AF37]/50">·</span>
+              <Link
+                to="/japanese-school-pallikaranai"
+                className="text-[11px] text-[#F3EBD8]/75 hover:text-[#FFD100] underline underline-offset-2"
+              >
+                Pallikaranai
+              </Link>
+            </div>
           </div>
 
           {/* Navigation */}

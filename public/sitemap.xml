@@ -2,26 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://chikaratech.vercel.app/</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://chikaratech.vercel.app/japanese-school-medavakkam</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://chikaratech.vercel.app/japanese-school-guindy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://chikaratech.vercel.app/japanese-school-pallikaranai</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://chikaratech.vercel.app/course</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://chikaratech.vercel.app/why-japan</loc>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://chikaratech.vercel.app/trainer</loc>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://chikaratech.vercel.app/services</loc>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://chikaratech.vercel.app/contact</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

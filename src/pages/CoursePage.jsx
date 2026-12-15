@@ -20,6 +20,8 @@ import {
   GATEWAY_INDIA_JAPAN,
 } from "../data/schoolData";
 import Reveal from "../components/Reveal";
+import SeoHead from "../components/SeoHead";
+import { getBreadcrumbJsonLd, getCourseJsonLd } from "../data/seoData";
 import { speakJapanese } from "../utils/japaneseSpeech";
 
 export default function CoursePage() {
@@ -35,6 +37,16 @@ export default function CoursePage() {
 
   return (
     <div>
+      <SeoHead
+        path="/course"
+        jsonLd={[
+          getCourseJsonLd(),
+          getBreadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "JLPT N5 Spoken Course", path: "/course" },
+          ]),
+        ]}
+      />
       {/* PAGE HEADER */}
       <section className="bg-royal-seigaiha bg-royal-glow text-white py-14 lg:py-20 border-b-2 border-[#D4AF37]/40 relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -54,7 +66,12 @@ export default function CoursePage() {
               Katakana, master{" "}
               <strong className="text-[#FFD100]">100 Kanji</strong> and{" "}
               <strong className="text-[#FFD100]">800 vocabulary words</strong>,
-              and carry out short, confident day-to-day conversations.
+              and carry out short, confident day-to-day conversations. Available
+              in{" "}
+              <strong className="text-white">
+                Medavakkam, Guindy &amp; Pallikaranai (Chennai)
+              </strong>{" "}
+              and Live Online.
             </p>
           </div>
 

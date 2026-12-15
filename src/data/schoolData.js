@@ -95,6 +95,7 @@ export const SCHOOL_INFO = {
   footerMotto: "SPEAK JAPANESE, OPEN NEW OPPORTUNITIES!",
   duration: "4 Months",
   mode: "Online / Offline",
+  locations: "Medavakkam, Guindy & Pallikaranai, Chennai",
   schedule: "2 Days Per Week",
   kanjiCount: "100 Kanji",
   vocabCount: "800+ Vocabulary Words",
@@ -321,8 +322,8 @@ export const FAQS = [
     a: "Yes! We offer 1 FREE Demo Class so you can experience Hari Sensei’s teaching style, clarity, and practical approach before enrolling.",
   },
   {
-    q: "What are the class mode, duration, and weekly schedule?",
-    a: "The complete JLPT N5 Spoken Course runs for 4 months with classes held 2 days per week. Both Online (accessible from Malaysia, India, or anywhere) and Offline modes are available.",
+    q: "What are the class mode, duration, and Chennai locations?",
+    a: "The complete JLPT N5 Spoken Course runs for 4 months with classes held 2 days per week. Both Live Online (accessible from India, Malaysia, or anywhere) and Offline batches serving Medavakkam, Guindy & Pallikaranai in Chennai are available.",
   },
   {
     q: "How does Chikara keep fees affordable without compromising quality?",
