@@ -247,6 +247,12 @@ export function getOrganizationJsonLd() {
     "@type": ["EducationalOrganization", "LocalBusiness"],
     name: "ChikaraTech — Chikara Online Japanese School",
     url: SITE_URL,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/logo-512.png`,
+      width: 512,
+      height: 512,
+    },
     image: DEFAULT_OG_IMAGE,
     alternateName: [
       "ChikaraTech",
