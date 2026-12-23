@@ -173,8 +173,15 @@ export default function Footer() {
             © {new Date().getFullYear()} ChikaraTech · {SCHOOL_INFO.name}. All rights reserved.
           </p>
           <p>
-            Learn Japanese for Life, Work &amp; Success · Crafted by{" "}
-            <span className="text-[#FFD100]/90 font-semibold">Selva Web Studio</span>
+            Learn Japanese for Life, Work &amp; Success · Built by{" "}
+            <a
+              href="https://harringtonstudio.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#FFD100]/90 hover:text-[#FFD100] font-semibold underline underline-offset-2 transition-colors"
+            >
+              Harrington Studio
+            </a>
           </p>
         </div>
       </div>
